@@ -1,8 +1,8 @@
 class WorkSwiftKit < Formula
   desc "Interactive dev environment setup for multi-account workflows (git, SSH, zsh, Claude Code, AI tools)"
   homepage "https://github.com/Samirlb/Work-Swift-Kit"
-  url "https://github.com/Samirlb/Work-Swift-Kit/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "6661dc529d135343da534a530924e6ce62cea8a3f4d3398489aaea33bf00cd34"
+  url "https://github.com/Samirlb/Work-Swift-Kit/archive/refs/tags/v0.5.2.tar.gz"
+  sha256 "fb5db54f69522d3df028f9886ffb9a079f73f3e81d989d0856e3b2322db44e44"
   license "MIT"
 
   depends_on "gum"
